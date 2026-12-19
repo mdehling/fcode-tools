@@ -250,10 +250,10 @@ char *wordlist_v2[MAX_BUILTIN_WORDS] = {
 /* d3 */    ",",                        /* ( n -- ) */
 /* d4 */    "u*x",                      /* ( u1_32 u2_32 -- product_64 ) */
 /* d5 */    "xu/mod",                   /* ( u1_64 u2_32 -- remainder_32 quot_32 ) */
-/* d6 */    "x+",                       /* ( x1 x2 -- x3 ) */
-/* d7 */    "x-",                       /* ( x1 x2 -- x3 ) */
-/* d8 */    NULL,
-/* d9 */    NULL,
+/* d6 */    NULL,
+/* d7 */    NULL,
+/* d8 */    "x+",                       /* ( x1 x2 -- x3 ) */
+/* d9 */    "x-",                       /* ( x1 x2 -- x3 ) */
 /* da */    NULL,
 /* db */    NULL,
 /* dc */    NULL,
